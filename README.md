@@ -9,10 +9,12 @@ TESTESTESTESTESTESTESTESTESTESTE
 - [Documentação Git](https://git-scm.com/doc)
 - [Documentação Github](https://docs.github.com/)
 
-## Aulas | Resumos |
+## 💻 Resumo das aulas
+
+| Aulas | Resumos |
 |--------|--------|
-|Gravando alterações no repositório local | [Resumos]
-() |
+| Aula 01 | [Resumo]() |
+| Aula 02 | [Resumo]() |
 
 
 Usando esse acento agudo vc cria caixas de código:
